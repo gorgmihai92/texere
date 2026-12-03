@@ -6,7 +6,7 @@
 
 Research is usually scattered across many applications and places: Zotero, Mendeley or EndNote, Word or Google Docs, a laptop, the cloud, a phone, USB sticks and external drives. Moving between them costs time and loses things along the way.
 
-Texere is a ready-made Obsidian vault for researchers who want one place for the whole process: finding references, reading PDFs, taking notes, writing, citing and exporting. This version comes with a map of philosophy, but you can reshape it for any discipline.
+Texere is a ready-made Obsidian vault for researchers who want one place for the whole process: finding references, reading PDFs, taking notes, writing, citing and exporting. This version comes with a map of philosophy, and Texere also offers a map of theology, which you add from the home page if you need it. You can reshape the vault for any discipline.
 
 ## Who it's for
 
@@ -48,7 +48,7 @@ Everything is plain Markdown on your computer. No account, no subscription.
 
 ## Inside
 
-One plugin, **Texere** (version 0.5.10), with modules you turn on or off in **Settings → Texere**:
+One plugin, **Texere** (version 0.5.11), with modules you turn on or off in **Settings → Texere**:
 
 - **References**: references, Zotero, citations, annotations and the bibliography.
 - **Export**: documents with citations and bibliography from References.

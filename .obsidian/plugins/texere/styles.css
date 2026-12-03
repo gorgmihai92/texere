@@ -1316,3 +1316,14 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 /* Texere: sublinierea în loc de evidențiere. Culorile din bara PDF-ului devin linii, ca să se vadă ce fac */
 .pdf-plus-color-palette.tx-ul .pdf-plus-color-palette-item-inner{height:4px;border-radius:2px;transform:translateY(7px)}
 .pdf-plus-color-palette .tx-style{margin-left:2px}
+/* Texere: „Actualizează din Zotero” — ce s-a schimbat în Zotero, câmp cu câmp */
+.tx-zr .tx-zr-sum{color:var(--text-muted);margin:0 0 .8em}
+.tx-zr .tx-zr-list{max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:.6em}
+.tx-zr .tx-zr-item{border:1px solid var(--background-modifier-border);border-radius:8px;padding:.5em .7em}
+.tx-zr .tx-zr-head{display:flex;gap:.4em;align-items:baseline;font-weight:600}
+.tx-zr .tx-zr-key{font-family:var(--font-monospace);font-size:.85em;color:var(--text-muted)}
+.tx-zr .tx-zr-row{display:block;padding:.15em 0 .15em 1.4em;font-size:.92em}
+.tx-zr .tx-zr-row input{margin-left:-1.4em;margin-right:.4em}
+.tx-zr .tx-zr-f{color:var(--text-muted)}
+.tx-zr .tx-zr-old{text-decoration:line-through;color:var(--text-faint)}
+.tx-zr .tx-zr-new{color:var(--text-normal);font-weight:500}
