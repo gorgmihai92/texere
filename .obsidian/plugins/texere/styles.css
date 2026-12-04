@@ -1335,3 +1335,10 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .tx-wait-bar.is-busy .tx-wait-fill { position: absolute; width: 35%; animation: tx-wait-slide 1.2s ease-in-out infinite; }
 @keyframes tx-wait-slide { from { left: -35%; } to { left: 100%; } }
 @media (prefers-reduced-motion: reduce) { .tx-wait-bar.is-busy .tx-wait-fill { animation: none; left: 0; width: 100%; opacity: 0.5; } }
+
+/* lista hărților noi (din pagina de pornire, „Vezi”) */
+.tx-maps-modal .tx-maps-row { display: flex; gap: 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--background-modifier-border); }
+.tx-maps-modal .tx-maps-info { flex: 1; min-width: 0; }
+.tx-maps-modal .tx-maps-name { font-weight: var(--font-semibold); margin-bottom: 4px; }
+.tx-maps-modal .tx-maps-acts { display: flex; gap: 8px; flex-shrink: 0; }
+@media (max-width: 600px) { .tx-maps-modal .tx-maps-row { flex-direction: column; align-items: stretch; } }
