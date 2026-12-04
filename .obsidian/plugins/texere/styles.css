@@ -1327,3 +1327,11 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .tx-zr .tx-zr-f{color:var(--text-muted)}
 .tx-zr .tx-zr-old{text-decoration:line-through;color:var(--text-faint)}
 .tx-zr .tx-zr-new{color:var(--text-normal);font-weight:500}
+
+/* notificarea de așteptare: bara de progres (shared/wait.js) */
+.tx-wait { display: flex; flex-direction: column; gap: 8px; min-width: 220px; }
+.tx-wait-bar { position: relative; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in srgb, currentColor 15%, transparent); }
+.tx-wait-fill { height: 100%; width: 2%; border-radius: 2px; background: var(--interactive-accent); transition: width 0.25s ease; }
+.tx-wait-bar.is-busy .tx-wait-fill { position: absolute; width: 35%; animation: tx-wait-slide 1.2s ease-in-out infinite; }
+@keyframes tx-wait-slide { from { left: -35%; } to { left: 100%; } }
+@media (prefers-reduced-motion: reduce) { .tx-wait-bar.is-busy .tx-wait-fill { animation: none; left: 0; width: 100%; opacity: 0.5; } }
