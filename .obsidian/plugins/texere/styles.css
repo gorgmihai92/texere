@@ -1378,3 +1378,4 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 /* ✎ pe o ciornă: cu eticheta lui */
 .view-action.tx-edit-act.is-draft { color: var(--text-accent); width: auto; gap: 4px; padding: 0 6px; display: inline-flex; align-items: center; }
 .view-action.tx-edit-act.is-draft::after { content: attr(data-label); font-size: var(--font-ui-smaller); }
+.txr-chip.is-on i { font-style: normal; color: var(--text-faint); font-size: 0.9em; }
