@@ -1352,3 +1352,21 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .texere-src .ts-start-next ol { margin: 4px 0 0; padding-left: 20px; }
 .texere-src .ts-start-next li { margin: 2px 0; }
 .texere-src .ts-back { display: inline-block; margin-bottom: 8px; font-size: var(--font-ui-small); color: var(--text-muted); }
+
+/* harta dezbaterii: mai multe concepte, filtrele pe etichete și surse */
+.txr-filters { align-items: center; margin-bottom: 6px; }
+.txr-filters .txr-chips-l { min-width: 64px; }
+.txr-chip.is-on { border-color: var(--interactive-accent); color: var(--text-normal); }
+.txr-chip-x { color: var(--text-faint); cursor: pointer; padding: 0 2px; font-weight: var(--font-semibold); }
+.txr-chip-x:hover { color: var(--text-accent); }
+.txr-chip-add { color: var(--text-muted); border-style: dashed; }
+.txr-mode { display: inline-flex; gap: 4px; margin-left: 8px; }
+.txr-mode .txr-fbtn { padding: 2px 10px; font-size: var(--font-ui-smaller); }
+
+/* ideile: pe Acasă și în fila Idei */
+.txi-ready { margin-left: 8px; font-size: var(--font-ui-smaller); padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--color-green) 15%, transparent); color: var(--color-green); font-weight: var(--font-normal); white-space: nowrap; }
+.txh-idea { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.txh-idea:hover b { color: var(--text-accent); }
+.txh-idea-m { color: var(--text-muted); font-size: var(--font-ui-small); }
+.txh-idea.is-empty { cursor: default; color: var(--text-muted); font-size: var(--font-ui-small); }
+.txh-ins-small { font-size: var(--font-ui-small); color: var(--text-muted); }
