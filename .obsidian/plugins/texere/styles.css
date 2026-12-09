@@ -1372,3 +1372,9 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .txh-idea-m { color: var(--text-muted); font-size: var(--font-ui-small); }
 .txh-idea.is-empty { cursor: default; color: var(--text-muted); font-size: var(--font-ui-small); }
 .txh-ins-small { font-size: var(--font-ui-small); color: var(--text-muted); }
+
+/* Insights: un buton pe rând (ex. „Pe aceeași hartă”) */
+.txi-row-btn { margin-left: 10px; font-size: var(--font-ui-smaller); padding: 2px 10px; height: auto; flex-shrink: 0; }
+/* ✎ pe o ciornă: cu eticheta lui */
+.view-action.tx-edit-act.is-draft { color: var(--text-accent); width: auto; gap: 4px; padding: 0 6px; display: inline-flex; align-items: center; }
+.view-action.tx-edit-act.is-draft::after { content: attr(data-label); font-size: var(--font-ui-smaller); }
