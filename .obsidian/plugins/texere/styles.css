@@ -1364,6 +1364,8 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .txr-mode .txr-fbtn { padding: 2px 10px; font-size: var(--font-ui-smaller); }
 
 /* ideile: pe Acasă și în fila Idei */
+.txi-itag { margin-left: 8px; font-size: var(--font-ui-smaller); padding: 1px 8px; border-radius: 999px; background: var(--background-modifier-hover); color: var(--text-muted); font-weight: var(--font-normal); white-space: nowrap; }
+.txi-itag.is-unwritten, .txi-itag.is-questions { background: color-mix(in srgb, var(--interactive-accent) 14%, transparent); color: var(--text-accent); }
 .txi-ready { margin-left: 8px; font-size: var(--font-ui-smaller); padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--color-green) 15%, transparent); color: var(--color-green); font-weight: var(--font-normal); white-space: nowrap; }
 .txh-idea { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .txh-idea:hover b { color: var(--text-accent); }
