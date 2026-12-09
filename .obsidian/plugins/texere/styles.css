@@ -1342,3 +1342,13 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .tx-maps-modal .tx-maps-name { font-weight: var(--font-semibold); margin-bottom: 4px; }
 .tx-maps-modal .tx-maps-acts { display: flex; gap: 8px; flex-shrink: 0; }
 @media (max-width: 600px) { .tx-maps-modal .tx-maps-row { flex-direction: column; align-items: stretch; } }
+
+/* „Adaugă o referință”, la început: exemple, conceptele din hărți, ce urmează */
+.texere-src .ts-start-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+.texere-src .ts-start-lbl { font-size: var(--font-ui-small); color: var(--text-faint); margin-right: 2px; }
+.texere-src .ts-chip { font-size: var(--font-ui-small); padding: 2px 10px; height: auto; border-radius: 999px; background: var(--background-secondary); box-shadow: none; border: 1px solid var(--background-modifier-border); color: var(--text-muted); cursor: pointer; }
+.texere-src .ts-chip:hover { color: var(--text-normal); border-color: var(--interactive-accent); }
+.texere-src .ts-start-next { margin-top: 14px; font-size: var(--font-ui-small); color: var(--text-muted); }
+.texere-src .ts-start-next ol { margin: 4px 0 0; padding-left: 20px; }
+.texere-src .ts-start-next li { margin: 2px 0; }
+.texere-src .ts-back { display: inline-block; margin-bottom: 8px; font-size: var(--font-ui-small); color: var(--text-muted); }
