@@ -1407,17 +1407,16 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .tx-fb .tx-fb-acts{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
 .tx-fb .tx-fb-err{font-size:var(--font-ui-small);color:var(--text-error);margin-top:10px}
 @media (max-width:500px){.tx-fb .tx-fb-row{flex-direction:column}}
-/* Evidențierea și nota ta (insights/pairs.js): o paranteză fină în stânga; punctată când n-ai scris nimic; la hover, mai vizibilă, cu butoanele */
-.markdown-source-view.mod-cm6 .cm-line.txp-l{position:relative;--txp-c:var(--text-faint)}
-.markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--txp-c);opacity:.55;pointer-events:none;transition:opacity .15s}
-.markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--txp-c);border-top-left-radius:3px}
-.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:3px;border-bottom:1.5px solid var(--txp-c);border-bottom-left-radius:3px}
-.markdown-source-view.mod-cm6 .cm-line.txp-alone::after{border-left:2px dotted var(--txp-c);border-top:none;border-bottom:none;width:0}
-.markdown-source-view.mod-cm6 .cm-line.txp-l.txp-on{--txp-c:var(--interactive-accent)}
-.markdown-source-view.mod-cm6 .cm-line.txp-l.txp-on::after{opacity:1}
-.markdown-source-view.mod-cm6 .cm-line.txp-n.txp-on{background:rgba(var(--interactive-accent-rgb, 124,92,255),.04)}
-.txp-acts{display:inline-flex;gap:2px;margin-left:8px;opacity:0;transition:opacity .15s;vertical-align:1px;user-select:none}
-.cm-line.txp-on .txp-acts{opacity:1}
-.txp-act{font-size:var(--font-ui-smaller);color:var(--text-faint);padding:0 6px;border-radius:10px;cursor:pointer;font-family:var(--font-interface);white-space:nowrap}
-.txp-act:hover{color:var(--text-accent);background:var(--background-modifier-hover)}
-@media (hover:none){.txp-acts{opacity:.8}}
+/* Evidențierea și nota ta (insights/pairs.js): nimic în nota obișnuită; când treci peste pasaj sau ai cursorul în el, o paranteză fină
+   cuprinde evidențierea și nota ta (punctată, dacă n-ai scris nimic) și apare un singur buton, „+ leagă” */
+.markdown-source-view.mod-cm6 .cm-line.txp-l{position:relative}
+.markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--interactive-accent);opacity:0;pointer-events:none;transition:opacity .15s}
+.markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--interactive-accent);border-top-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:3px;border-bottom:1.5px solid var(--interactive-accent);border-bottom-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-alone::after{border-left:2px dotted var(--interactive-accent);border-top:none;border-bottom:none;width:0}
+.markdown-source-view.mod-cm6 .cm-line.txp-l:is(.txp-on,.txp-cur)::after{opacity:.8}
+.txp-acts{display:none;margin-left:8px;vertical-align:1px;user-select:none}
+.cm-line:is(.txp-on,.txp-cur) .txp-acts{display:inline-flex}
+.txp-act{font-size:var(--font-ui-smaller);color:var(--text-accent);padding:0 7px;border-radius:10px;cursor:pointer;font-family:var(--font-interface);white-space:nowrap;background:var(--background-modifier-hover)}
+.txp-act:hover{background:var(--background-modifier-active-hover)}
+.txp-kind{color:var(--text-faint);font-size:var(--font-ui-smaller)}
