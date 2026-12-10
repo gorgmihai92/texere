@@ -1410,9 +1410,14 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 /* Evidențierea și nota ta (insights/pairs.js): nimic în nota obișnuită; când treci peste pasaj sau ai cursorul în el, o paranteză fină
    cuprinde evidențierea și nota ta (punctată, dacă n-ai scris nimic) și apare un singur buton, „+ leagă” */
 .markdown-source-view.mod-cm6 .cm-line.txp-l{position:relative}
-.markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--interactive-accent);opacity:0;pointer-events:none;transition:opacity .15s}
-.markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--interactive-accent);border-top-left-radius:3px}
-.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:18px}
+.markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--txp-c);opacity:0;pointer-events:none;transition:opacity .15s}
+.markdown-source-view.mod-cm6 .cm-line.txp-l{--txp-c:var(--text-faint)}
+.markdown-source-view.mod-cm6 .cm-line.txp-l:is(.txp-on,.txp-cur){--txp-c:var(--interactive-accent)}
+.markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--txp-c);border-top-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:3px;border-bottom:1.5px solid var(--txp-c);border-bottom-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-bot:is(.txp-on,.txp-cur)::after{bottom:18px;border-bottom:none}
+/* în rest: o linie estompată leagă evidențierea de nota ta (doar unde ai scris o notă) */
+.markdown-source-view.mod-cm6 .cm-line.txp-l:not(.txp-alone)::after{opacity:.5}
 .markdown-source-view.mod-cm6 .cm-line.txp-l:is(.txp-on,.txp-cur)::after{opacity:.8}
 .txp-acts{display:none;position:absolute;left:-30px;bottom:2px;z-index:2;user-select:none}
 .cm-line:is(.txp-on,.txp-cur) .txp-acts{display:inline-flex}

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea \xEEntr-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.35"
-date: "Versiunea 0.5.35 \xB7 10 decembrie 2026"
+version: "0.5.36"
+date: "Versiunea 0.5.36 \xB7 10 decembrie 2026"
 ---
 
 ## 1. \xCEnceput
@@ -112,7 +112,7 @@ Cum func\u021Bioneaz\u0103:
 | portocaliu | \`#definition\` | defini\u021Bii |
 | gri | \`#word\` | termeni de re\u021Binut |
 
-**Avantaje**: \xEEntr-un cititor de PDF obi\u0219nuit, sublinierile r\u0103m\xE2n \xEEn fi\u0219ier. Aici devin noti\u021Be pe care le po\u021Bi c\u0103uta \xEEn toate lecturile, de exemplu tot ce ai marcat cu \`#disagree\`. Culoarea pe care o alegi \xEEn timp ce cite\u0219ti este deja o prim\u0103 judecat\u0103 asupra textului. Sub fiecare pasaj po\u021Bi scrie una sau dou\u0103 propozi\u021Bii cu cuvintele tale (**Distileaz\u0103**, din pagina de pornire), astfel c\u0103 atunci c\xE2nd \xEEncepi s\u0103 scrii, materialul este deja sortat \u0219i citat. Nota ta e ce scrii lipit de pasaj sau, dac\u0103 nu e nimic lipit, paragraful de dup\u0103 un singur r\xE2nd gol. C\xE2nd treci peste pasaj, o parantez\u0103 fin\u0103 \xEE\u021Bi arat\u0103 ce se socote\u0219te not\u0103, iar (+) din margine \xEEl leag\u0103 de o pagin\u0103 sau o etichet\u0103.
+**Avantaje**: \xEEntr-un cititor de PDF obi\u0219nuit, sublinierile r\u0103m\xE2n \xEEn fi\u0219ier. Aici devin noti\u021Be pe care le po\u021Bi c\u0103uta \xEEn toate lecturile, de exemplu tot ce ai marcat cu \`#disagree\`. Culoarea pe care o alegi \xEEn timp ce cite\u0219ti este deja o prim\u0103 judecat\u0103 asupra textului. Sub fiecare pasaj po\u021Bi scrie una sau dou\u0103 propozi\u021Bii cu cuvintele tale (**Distileaz\u0103**, din pagina de pornire), astfel c\u0103 atunci c\xE2nd \xEEncepi s\u0103 scrii, materialul este deja sortat \u0219i citat. Nota ta e ce scrii lipit de pasaj sau, dac\u0103 nu e nimic lipit, paragraful de dup\u0103 un singur r\xE2nd gol. O linie estompat\u0103 leag\u0103 pasajul de nota ta, iar c\xE2nd treci peste el se aprinde \u0219i \xEE\u021Bi arat\u0103 ce se socote\u0219te not\u0103, iar (+) din margine \xEEl leag\u0103 de o pagin\u0103 sau o etichet\u0103.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/own-words.mp4" title="Scrii o propozi\u021Bie cu cuvintele tale sub un pasaj" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
 
@@ -267,6 +267,9 @@ Dac\u0103 configurarea nu a putut face un pas, \xEEl faci tu, de m\xE2n\u0103:
 
 Texere caut\u0103 singur versiunile noi. C\xE2nd apare una, pagina de pornire \u021Bi-o arat\u0103, iar tu o instalezi cu **Actualizeaz\u0103** \u0219i **Re\xEEncarc\u0103**. Ce aduce o versiune pentru seif, de exemplu un \u0219ablon nou, doar \u021Bi se propune, cu **Adaug\u0103** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
 
+**0.5.36** \xB7 10 decembrie 2026
+- **O linie estompat\u0103 leag\u0103 mereu eviden\u021Bierea de nota ta**, acolo unde ai scris o not\u0103. La hover sau cu cursorul \xEEn pasaj, se aprinde, cu (+).
+
 **0.5.35** \xB7 10 decembrie 2026
 - **Leg\u0103tura ajunge unde e (+):** pe r\xE2ndul pe care l-ai deschis, nu pe cel de deasupra.
 
@@ -408,8 +411,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.35"
-date: "Version 0.5.35 \xB7 10 December 2026"
+version: "0.5.36"
+date: "Version 0.5.36 \xB7 10 December 2026"
 ---
 
 ## 1. Start
@@ -517,7 +520,7 @@ How it works:
 | orange | \`#definition\` | definitions |
 | grey | \`#word\` | terms to remember |
 
-**Why it helps**: in an ordinary PDF reader, highlights stay in the file. Here they become notes you can search across all your readings, for example everything you marked \`#disagree\`. The colour you choose while reading is already a first judgement about the text. Under each passage you can write one or two sentences in your own words (**Distil**, from the home page), so that when you start writing, your material is already sorted and cited. Your note is what you write right under the passage or, if nothing is there, the paragraph after one blank line. When you hover over the passage, a thin bracket shows what counts as your note, and the (+) in the margin links it to a page or a tag.
+**Why it helps**: in an ordinary PDF reader, highlights stay in the file. Here they become notes you can search across all your readings, for example everything you marked \`#disagree\`. The colour you choose while reading is already a first judgement about the text. Under each passage you can write one or two sentences in your own words (**Distil**, from the home page), so that when you start writing, your material is already sorted and cited. Your note is what you write right under the passage or, if nothing is there, the paragraph after one blank line. A faint line joins the passage and your note, and when you hover over it, it lights up to show what counts as your note, and the (+) in the margin links it to a page or a tag.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/own-words.mp4" title="Writing a sentence in your own words under a passage" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
 
@@ -671,6 +674,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.36** \xB7 10 December 2026
+- **A faint line always joins a highlight and your note**, where you've written one. On hover or with your cursor in the passage it lights up, with the (+).
 
 **0.5.35** \xB7 10 December 2026
 - **The link goes where the (+) is:** on the line where you opened it, not the one above.
