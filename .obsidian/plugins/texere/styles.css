@@ -1419,4 +1419,7 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .cm-line:is(.txp-on,.txp-cur) .txp-acts{display:inline-flex}
 .txp-act{font-size:var(--font-ui-smaller);color:var(--text-accent);padding:0 7px;border-radius:10px;cursor:pointer;font-family:var(--font-interface);white-space:nowrap;background:var(--background-modifier-hover)}
 .txp-act:hover{background:var(--background-modifier-active-hover)}
+.txp-act.txp-inline{background:none;color:var(--text-faint);padding:0 5px}
+.txp-act.txp-inline:hover{color:var(--text-muted);background:var(--background-modifier-hover)}
+.txp-acts{gap:2px}
 .txp-kind{color:var(--text-faint);font-size:var(--font-ui-smaller)}
