@@ -40,7 +40,7 @@ Then open a new tab. You'll see your last files, **Add a reference**, **Export**
 - **Citations.** Type `@` and pick the reference. Citations show in your style: APA, Chicago, MLA or any of 10,000+ styles.
 - **Export.** PDF, Word or Markdown, with bibliography, contents and page numbers, using a general template or the University of Bucharest thesis templates.
 - **Reference stats.** How others cite each reference (scite, OpenAlex, Semantic Scholar) and what you highlighted.
-- **Insights** (BETA). How much you write, paste and delete; a writing companion for drafts; unlinked mentions; patterns in your reading and writing.
+- **Insights**. How much you write, paste and delete; a writing companion for drafts; unlinked mentions; patterns in your reading and writing.
 - **Help.** The whole guide, with a short clip for each step, the frequent questions and all the shortcuts, in Romanian or English, inside Texere.
 - **Updates.** When there's a new version, the home page shows it with an **Update** button; nothing installs without your click, and **What's new** tells you what changed. Your notes are never touched.
 
@@ -48,11 +48,11 @@ Everything is plain Markdown on your computer. No account, no subscription.
 
 ## Inside
 
-One plugin, **Texere** (version 0.5.25), with modules you turn on or off in **Settings → Texere**:
+One plugin, **Texere** (version 0.5.26), with modules you turn on or off in **Settings → Texere**:
 
 - **References**: references, Zotero, citations, annotations and the bibliography.
 - **Export**: documents with citations and bibliography from References.
-- **Insights** (BETA): experimental, and getting better with each version.
+- **Insights**: your ideas and the debate map of each concept, your writing (typed, pasted, from highlights), unlinked mentions and patterns in your reading.
 - **Edit mode**: when you have a draft, try versions of a word, a sentence or a paragraph, dim a passage to read the page without it, or move text to Cuts, and nothing is final until you choose.
 
 Texere uses one other plugin, PDF++, for annotations. The vault also has Style Settings, Omnisearch, Excalidraw and Editing Toolbar. You don't need Zotero, Word, Pandoc or LaTeX.

@@ -1076,10 +1076,6 @@ body{--txi-good:#1a7fd4;--txi-bad:#e8590c}body.theme-dark{--txi-good:#3a86e0;--t
 /* Setări → Texere: o singură linie sub file și una sub titlul secțiunii (fără linia de sus a primului rând) */
 .texere-settings .ts-head~.ts-body>.setting-item:not(.setting-item~.setting-item),.texere-settings .ts-head~.setting-item:not(.setting-item~.setting-item){border-top:0}
 /* BETA: Insights e încă în lucru; aceeași etichetă peste tot, în portocaliu (culoarea temei, nu accentul violet) */
-.tx-beta{display:inline-block;margin-left:6px;padding:1px 5px 0;border-radius:4px;font-size:9.5px;line-height:14px;font-weight:700;letter-spacing:.07em;vertical-align:2px;color:var(--color-orange);background:rgba(var(--color-orange-rgb),.14);box-shadow:inset 0 0 0 1px rgba(var(--color-orange-rgb),.28);text-transform:uppercase;white-space:nowrap;font-family:var(--font-interface)}
-.tx-secbtn .tx-beta,.txh-label .tx-beta{vertical-align:1px}
-.txh-nb .tx-beta{font-size:8.5px;line-height:12px;padding:0 4px;margin-left:5px;vertical-align:1px}
-.ts-head-t .tx-beta,.txi-title .tx-beta{vertical-align:4px}
 
 /* ——— Ajutorul: căutarea, întrebările și ghidul, două zone pe aceeași pagină ——— */
 .texere-help .txhp-input{width:100%;height:42px;margin:0 0 6px;padding:0 14px;font-size:var(--font-ui-medium);border:1px solid var(--background-modifier-border);border-radius:10px;background:var(--background-primary);box-shadow:none;outline:none;transition:border-color .12s,box-shadow .12s}
