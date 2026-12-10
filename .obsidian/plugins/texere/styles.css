@@ -1417,9 +1417,16 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .markdown-source-view.mod-cm6 .cm-line.txp-l:is(.txp-on,.txp-cur)::after{opacity:.8}
 .txp-acts{display:none;margin-left:8px;vertical-align:1px;user-select:none}
 .cm-line:is(.txp-on,.txp-cur) .txp-acts{display:inline-flex}
-.txp-act{font-size:var(--font-ui-smaller);color:var(--text-accent);padding:0 7px;border-radius:10px;cursor:pointer;font-family:var(--font-interface);white-space:nowrap;background:var(--background-modifier-hover)}
-.txp-act:hover{background:var(--background-modifier-active-hover)}
-.txp-act.txp-inline{background:none;color:var(--text-faint);padding:0 5px}
-.txp-act.txp-inline:hover{color:var(--text-muted);background:var(--background-modifier-hover)}
-.txp-acts{gap:2px}
+.txp-plus{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;font-size:12px;line-height:1;color:var(--text-muted);background:var(--background-modifier-hover);cursor:pointer;font-family:var(--font-interface)}
+.txp-plus:hover{color:var(--text-on-accent);background:var(--interactive-accent)}
+.txp-box{position:fixed;z-index:var(--layer-popover);width:300px;background:var(--background-primary);border:1px solid var(--background-modifier-border);border-radius:8px;box-shadow:var(--shadow-s);padding:6px;font-family:var(--font-interface)}
+.txp-box input{width:100%;font-size:var(--font-ui-small);margin-bottom:4px}
+.txp-list{max-height:220px;overflow-y:auto}
+.txp-opt{display:flex;align-items:baseline;gap:8px;padding:4px 8px;border-radius:5px;font-size:var(--font-ui-small);cursor:pointer}
+.txp-opt.is-sel{background:var(--background-modifier-hover)}
+.txp-opt-n{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.txp-opt-m{color:var(--text-faint);font-size:var(--font-ui-smaller);white-space:nowrap}
+.txp-new{font-size:var(--font-ui-smaller);white-space:nowrap;color:var(--text-accent);background:rgba(var(--interactive-accent-rgb,124,92,255),.12);padding:0 6px;border-radius:4px}
 .txp-kind{color:var(--text-faint);font-size:var(--font-ui-smaller)}
+/* sugestiile Obsidian pentru linkuri (în notă și în proprietăți, de exemplu atașamentele): doar numele, fără calea paginii */
+.suggestion-container .suggestion-item.mod-complex .suggestion-note{display:none}
