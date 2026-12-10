@@ -1387,3 +1387,41 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .txh-ins-foot { margin-top: 6px; font-size: var(--font-ui-smaller); color: var(--text-faint); }
 .txh-ins-foot a { color: var(--text-faint); cursor: pointer; text-decoration: none; }
 .txh-ins-foot a:hover { color: var(--text-accent); }
+/* pagina principală, 0.5.25: salutul cu ziua și scrisul de azi; „De pus în ordine” într-un singur rând */
+.texere-home .txh-desc a.txh-today{color:var(--text-muted);text-decoration:none}
+.texere-home .txh-desc a.txh-today:hover{color:var(--text-accent)}
+.texere-home .txh-todo{font-size:var(--font-ui-small);color:var(--text-faint);line-height:1.7}
+.texere-home .txh-todo a{color:var(--text-muted);text-decoration:none}
+.texere-home .txh-todo a:hover{color:var(--text-accent)}
+/* ideile și „Continuă” arată la fel: același rând, aceeași greutate, același hover */
+.texere-home .txh-idea{padding:5px 6px;margin:0 -6px;border-radius:6px}
+.texere-home .txh-idea:hover{background:var(--background-modifier-hover)}
+.texere-home .txh-idea-n{font-weight:var(--font-normal)}
+.texere-home .txh-idea:hover .txh-idea-n{color:var(--text-normal)}
+.texere-home .txh-idea.is-empty:hover{background:none}
+/* Trimite feedback (core/feedback.js) */
+.tx-fb .tx-fb-seg{display:flex;gap:6px;margin:10px 0}
+.tx-fb .tx-fb-seg button{flex:1}
+.tx-fb .tx-fb-seg button.is-on{background:var(--interactive-accent);color:var(--text-on-accent)}
+.tx-fb textarea.tx-fb-msg{width:100%;resize:vertical;min-height:120px;font-size:var(--font-ui-medium)}
+.tx-fb textarea.tx-fb-msg.is-empty{border-color:var(--text-error)}
+.tx-fb .tx-fb-row{display:flex;gap:8px;margin-top:8px}
+.tx-fb .tx-fb-row input{flex:1;min-width:0}
+.tx-fb .tx-fb-note{font-size:var(--font-ui-smaller);color:var(--text-faint);margin:8px 0 0}
+.tx-fb .tx-fb-acts{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.tx-fb .tx-fb-err{font-size:var(--font-ui-small);color:var(--text-error);margin-top:10px}
+@media (max-width:500px){.tx-fb .tx-fb-row{flex-direction:column}}
+/* Evidențierea și nota ta (insights/pairs.js): o paranteză fină în stânga; punctată când n-ai scris nimic; la hover, mai vizibilă, cu butoanele */
+.markdown-source-view.mod-cm6 .cm-line.txp-l{position:relative;--txp-c:var(--text-faint)}
+.markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--txp-c);opacity:.55;pointer-events:none;transition:opacity .15s}
+.markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--txp-c);border-top-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:3px;border-bottom:1.5px solid var(--txp-c);border-bottom-left-radius:3px}
+.markdown-source-view.mod-cm6 .cm-line.txp-alone::after{border-left:2px dotted var(--txp-c);border-top:none;border-bottom:none;width:0}
+.markdown-source-view.mod-cm6 .cm-line.txp-l.txp-on{--txp-c:var(--interactive-accent)}
+.markdown-source-view.mod-cm6 .cm-line.txp-l.txp-on::after{opacity:1}
+.markdown-source-view.mod-cm6 .cm-line.txp-n.txp-on{background:rgba(var(--interactive-accent-rgb, 124,92,255),.04)}
+.txp-acts{display:inline-flex;gap:2px;margin-left:8px;opacity:0;transition:opacity .15s;vertical-align:1px;user-select:none}
+.cm-line.txp-on .txp-acts{opacity:1}
+.txp-act{font-size:var(--font-ui-smaller);color:var(--text-faint);padding:0 6px;border-radius:10px;cursor:pointer;font-family:var(--font-interface);white-space:nowrap}
+.txp-act:hover{color:var(--text-accent);background:var(--background-modifier-hover)}
+@media (hover:none){.txp-acts{opacity:.8}}
