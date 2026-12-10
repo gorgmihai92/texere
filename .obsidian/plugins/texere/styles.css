@@ -1429,3 +1429,5 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .txp-kind{color:var(--text-faint);font-size:var(--font-ui-smaller)}
 /* sugestiile Obsidian pentru linkuri (în notă și în proprietăți, de exemplu atașamentele): doar numele, fără calea paginii */
 .suggestion-container .suggestion-item.mod-complex .suggestion-note{display:none}
+/* drumul de la text la (+) din margine: tot „în pasaj”, ca paranteza și (+) să nu dispară pe drum */
+.markdown-source-view.mod-cm6 .cm-line.txp-l:not(.HyperMD-quote)::before{content:"";position:absolute;left:-36px;top:0;bottom:0;width:36px}
