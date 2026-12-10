@@ -1412,10 +1412,9 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .markdown-source-view.mod-cm6 .cm-line.txp-l{position:relative}
 .markdown-source-view.mod-cm6 .cm-line.txp-l::after{content:"";position:absolute;left:-22px;top:0;bottom:0;width:5px;border-left:1.5px solid var(--interactive-accent);opacity:0;pointer-events:none;transition:opacity .15s}
 .markdown-source-view.mod-cm6 .cm-line.txp-top::after{top:3px;border-top:1.5px solid var(--interactive-accent);border-top-left-radius:3px}
-.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:3px;border-bottom:1.5px solid var(--interactive-accent);border-bottom-left-radius:3px}
-.markdown-source-view.mod-cm6 .cm-line.txp-alone::after{border-left:2px dotted var(--interactive-accent);border-top:none;border-bottom:none;width:0}
+.markdown-source-view.mod-cm6 .cm-line.txp-bot::after{bottom:18px}
 .markdown-source-view.mod-cm6 .cm-line.txp-l:is(.txp-on,.txp-cur)::after{opacity:.8}
-.txp-acts{display:none;margin-left:8px;vertical-align:1px;user-select:none}
+.txp-acts{display:none;position:absolute;left:-30px;bottom:2px;z-index:2;user-select:none}
 .cm-line:is(.txp-on,.txp-cur) .txp-acts{display:inline-flex}
 .txp-plus{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;font-size:12px;line-height:1;color:var(--text-muted);background:var(--background-modifier-hover);cursor:pointer;font-family:var(--font-interface)}
 .txp-plus:hover{color:var(--text-on-accent);background:var(--interactive-accent)}
