@@ -1444,3 +1444,9 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .tx-imp-opt input{margin-top:3px;flex:none}
 .tx-imp-l{font-weight:var(--font-medium)}
 .tx-imp-d{font-size:var(--font-ui-smaller);color:var(--text-muted);margin-top:2px}
+/* meniul (+): grupuri cu titlu mic și iconițe */
+.tx-menu .tx-menu-sec{font-size:var(--font-ui-smaller);color:var(--text-faint);text-transform:uppercase;letter-spacing:.06em;padding:8px 12px 2px}
+.tx-menu .tx-menu-sec:not(:first-child){margin-top:4px;border-top:1px solid var(--background-modifier-border);padding-top:10px}
+.tx-menu .tx-edit-lab-row.has-ic{display:flex;align-items:center;gap:10px}
+.tx-menu .tx-menu-ic{display:inline-flex;color:var(--text-muted)}
+.tx-menu .tx-menu-ic svg{width:16px;height:16px}
