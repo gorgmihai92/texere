@@ -1436,3 +1436,11 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .suggestion-container .suggestion-item.mod-complex .suggestion-note{display:none}
 /* drumul de la text la (+) din margine: tot „în pasaj”, ca paranteza și (+) să nu dispară pe drum */
 .markdown-source-view.mod-cm6 .cm-line.txp-l:not(.HyperMD-quote)::before{content:"";position:absolute;left:-36px;top:0;bottom:0;width:36px}
+/* importul: ce devine fiecare document (notă, referință), două bife sus */
+.tx-imp-what{margin:4px 0 10px}
+.tx-imp-q{font-weight:var(--font-semibold);margin-bottom:6px}
+.tx-imp-opt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer}
+.tx-imp-opt:hover{background:var(--background-modifier-hover)}
+.tx-imp-opt input{margin-top:3px;flex:none}
+.tx-imp-l{font-weight:var(--font-medium)}
+.tx-imp-d{font-size:var(--font-ui-smaller);color:var(--text-muted);margin-top:2px}
